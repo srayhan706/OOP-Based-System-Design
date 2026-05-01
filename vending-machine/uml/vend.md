@@ -1,3 +1,5 @@
+```mermaid
+
 classDiagram
 
 class VendingMachine {
@@ -63,3 +65,6 @@ VendingMachine --> State
 State <|-- IdleState
 State <|-- HasSelectionState
 State <|-- DispenseState
+
+
+```
